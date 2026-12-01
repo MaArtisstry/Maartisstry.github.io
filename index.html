@@ -1,23 +1,21 @@
 
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f8e8ed">
-<meta name="description" content="MA.Artistry — Nail artistry, cluster lashes, pedicure and piercing at Atapa Junction, Ige, Ipaja, Lagos. Book your appointment on WhatsApp.">
+<meta name="theme-color" content="#f8e9ee">
+<meta name="description" content="MA.Artistry — Where Beauty Meets Perfection. Nail artistry, cluster lashes, pedicure and piercing in Ipaja, Lagos.">
 <title>MA.Artistry | Where Beauty Meets Perfection</title>
 
 <style>
 :root {
-  --pink: #e8a8bb;
-  --soft-pink: #f8e8ed;
-  --deep-pink: #bd718b;
-  --black: #171316;
-  --white: #fffdfd;
-  --muted: #766b70;
+  --pink: #d995ad;
+  --light-pink: #f8e9ee;
+  --pale-pink: #fff8fa;
+  --black: #191417;
+  --grey: #766c70;
+  --white: #fff;
 }
 
 * {
@@ -32,30 +30,25 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: var(--white);
   color: var(--black);
+  background: var(--white);
   line-height: 1.6;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
 button, input, select {
   font: inherit;
 }
 
-img {
-  display: block;
-  width: 100%;
-}
-
-/* NAVIGATION */
+/* HEADER */
 
 header {
-  width: 100%;
-  padding: 18px 7%;
+  height: 76px;
+  padding: 0 7%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -63,18 +56,19 @@ header {
   position: absolute;
   top: 0;
   left: 0;
-  z-index: 10;
+  width: 100%;
+  z-index: 20;
 }
 
 .logo {
   font-family: Georgia, serif;
-  font-size: 27px;
+  font-size: 25px;
   font-weight: bold;
   letter-spacing: 1px;
 }
 
 .logo span {
-  color: var(--deep-pink);
+  color: var(--pink);
 }
 
 nav {
@@ -84,53 +78,46 @@ nav {
 }
 
 nav a {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: bold;
   letter-spacing: 1px;
   text-transform: uppercase;
 }
 
 nav a:hover {
-  color: var(--deep-pink);
-}
-
-.nav-book {
-  background: var(--black);
-  color: white;
-  padding: 11px 18px;
-  border-radius: 3px;
+  color: var(--pink);
 }
 
 .menu-button {
   display: none;
-  border: 0;
+  border: none;
   background: none;
-  font-size: 26px;
+  font-size: 27px;
   cursor: pointer;
 }
 
 /* HERO */
 
 .hero {
-  min-height: 690px;
+  min-height: 700px;
   height: 92vh;
   max-height: 850px;
-  background:
-    linear-gradient(90deg, rgba(15,10,13,.73), rgba(15,10,13,.25)),
-    url("IMG_5406.jpeg") center 42% / cover no-repeat;
+  padding: 120px 9% 70px;
   display: flex;
   align-items: center;
-  padding: 110px 9% 70px;
   color: white;
+  background:
+    linear-gradient(90deg, rgba(15,10,13,.72), rgba(15,10,13,.22)),
+    url("IMG_5406.jpeg") center center / cover no-repeat;
 }
 
 .hero-content {
-  max-width: 620px;
+  max-width: 600px;
 }
 
-.hero-tag {
-  color: #f3c5d3;
-  font-size: 12px;
+.hero-label {
+  color: #f2c2d1;
+  font-size: 11px;
   font-weight: bold;
   letter-spacing: 4px;
   margin-bottom: 22px;
@@ -145,35 +132,34 @@ nav a:hover {
 }
 
 .hero h1 span {
-  color: #f0b8ca;
+  color: #edb4c6;
 }
 
 .hero-description {
+  color: #f4e9ed;
   font-size: 15px;
   max-width: 430px;
-  color: #f4e9ed;
   margin-bottom: 30px;
 }
 
 .primary-button {
   display: inline-block;
-  background: var(--deep-pink);
+  padding: 14px 27px;
+  background: var(--pink);
   color: white;
-  padding: 15px 28px;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: bold;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  border: 1px solid var(--deep-pink);
   transition: .3s;
 }
 
 .primary-button:hover {
-  background: transparent;
-  border-color: white;
+  background: white;
+  color: var(--black);
 }
 
-/* GENERAL SECTIONS */
+/* GENERAL SECTION STYLING */
 
 section {
   padding: 85px 8%;
@@ -185,158 +171,162 @@ section {
 }
 
 .section-heading small {
-  color: var(--deep-pink);
-  text-transform: uppercase;
-  letter-spacing: 3px;
+  color: #b66e88;
   font-size: 11px;
   font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 
 .section-heading h2 {
   font-family: Georgia, serif;
-  font-size: clamp(32px, 5vw, 48px);
+  font-size: clamp(33px, 5vw, 47px);
   font-weight: normal;
   margin-top: 8px;
 }
 
 .section-heading p {
-  color: var(--muted);
+  color: var(--grey);
   font-size: 14px;
+  max-width: 540px;
   margin: 10px auto 0;
-  max-width: 520px;
 }
 
-/* ABOUT */
-
-.about {
-  background: var(--soft-pink);
-  text-align: center;
-}
-
-.about-content {
-  max-width: 760px;
-  margin: auto;
-}
-
-.about-content h2 {
-  font-family: Georgia, serif;
-  font-size: clamp(34px, 5vw, 48px);
-  font-weight: normal;
-  margin: 12px 0 20px;
-}
-
-.about-content p {
-  font-size: 15px;
-  color: #62565c;
-  line-height: 2;
-}
-
-/* SERVICES */
+/* OUR SERVICES */
 
 .services {
   background: var(--white);
 }
 
 .service-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
   max-width: 1000px;
   margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
 }
 
-.service-card {
-  background: #fff8fa;
+.service-item {
+  min-height: 145px;
+  padding: 30px 25px;
+  background: var(--pale-pink);
   border: 1px solid #f0dce3;
-  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
   transition: .3s;
 }
 
-.service-card:hover {
+.service-item:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 30px rgba(70, 30, 45, .08);
+  border-color: var(--pink);
 }
 
 .service-number {
-  color: var(--deep-pink);
   font-family: Georgia, serif;
-  font-size: 17px;
+  font-size: 27px;
+  color: var(--pink);
 }
 
-.service-card h3 {
+.service-item h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+}
+
+.service-item p {
+  color: var(--grey);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* PRICE LIST */
+
+.pricing {
+  background: var(--light-pink);
+}
+
+.price-container {
+  max-width: 760px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.price-category {
+  background: white;
+  padding: 28px 32px;
+  border: 1px solid #efd8e1;
+}
+
+.price-category h3 {
   font-family: Georgia, serif;
   font-size: 27px;
   font-weight: normal;
-  margin: 8px 0 17px;
+  padding-bottom: 15px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #f0dce3;
 }
 
-.price-list {
-  list-style: none;
-}
-
-.price-list li {
+.price-row {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px solid #efdee4;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3e8ec;
   font-size: 14px;
 }
 
-.price-list li:last-child {
+.price-row:last-child {
   border-bottom: none;
 }
 
-.price-list span:last-child {
-  font-weight: bold;
+.price-row strong {
+  color: #a75f79;
   white-space: nowrap;
-  color: #9e526d;
 }
 
-.service-note {
-  margin-top: 13px;
-  color: var(--muted);
+.price-note {
+  color: var(--grey);
   font-size: 12px;
+  margin-top: 12px;
 }
 
 /* GALLERY */
 
 .gallery {
-  background: var(--soft-pink);
+  background: white;
 }
 
 .gallery-grid {
-  max-width: 950px;
+  max-width: 900px;
   margin: auto;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
+  gap: 16px;
 }
 
 .gallery-grid img {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: 3px;
-  transition: .3s;
+  display: block;
 }
 
-.gallery-grid img:hover {
-  transform: scale(1.015);
-}
-
-/* BOOKING */
+/* APPOINTMENTS */
 
 .booking {
-  background: #fff;
+  background: var(--light-pink);
 }
 
 .booking-wrapper {
-  max-width: 760px;
+  max-width: 750px;
   margin: auto;
-  background: #fff8fa;
-  border: 1px solid #f0dce3;
-  padding: clamp(22px, 5vw, 45px);
+  padding: 35px;
+  background: white;
+  border: 1px solid #efd8e1;
 }
 
 .booking-form {
@@ -358,49 +348,45 @@ section {
 .form-group label {
   font-size: 12px;
   font-weight: bold;
-  letter-spacing: .5px;
 }
 
 .form-group input,
 .form-group select {
   width: 100%;
   padding: 14px;
-  border: 1px solid #e7cbd5;
+  border: 1px solid #e8d3db;
+  border-radius: 2px;
   background: white;
   outline: none;
-  border-radius: 2px;
-  color: var(--black);
 }
 
 .form-group input:focus,
 .form-group select:focus {
-  border-color: var(--deep-pink);
+  border-color: var(--pink);
 }
 
 .submit-button {
   grid-column: 1 / -1;
-  width: 100%;
   border: none;
   background: var(--black);
   color: white;
   padding: 16px;
-  cursor: pointer;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: bold;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  letter-spacing: 1.3px;
+  cursor: pointer;
   transition: .3s;
 }
 
 .submit-button:hover {
-  background: var(--deep-pink);
+  background: #b66e88;
 }
 
 .booking-note {
   text-align: center;
+  color: var(--grey);
   font-size: 12px;
-  color: var(--muted);
-  margin-top: 18px;
+  margin-top: 17px;
 }
 
 /* CONTACT */
@@ -412,14 +398,18 @@ section {
 }
 
 .contact .section-heading p {
-  color: #d3c5ca;
+  color: #d7cbd0;
 }
 
 .contact-details {
-  margin: 25px auto;
   line-height: 2;
   font-size: 14px;
   color: #eadde2;
+  margin: 25px 0;
+}
+
+.contact-details strong {
+  color: #edb4c6;
 }
 
 .contact-links {
@@ -427,61 +417,58 @@ section {
   justify-content: center;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 25px;
 }
 
 .contact-links a {
-  border: 1px solid #b97890;
+  border: 1px solid var(--pink);
   padding: 12px 20px;
-  font-size: 12px;
+  font-size: 11px;
   letter-spacing: 1px;
   transition: .3s;
 }
 
 .contact-links a:hover {
-  background: var(--deep-pink);
-  border-color: var(--deep-pink);
+  background: var(--pink);
 }
 
 /* FOOTER */
 
 footer {
   background: #100d0f;
-  color: #c9b9c0;
+  color: #cbbdc3;
   text-align: center;
   padding: 25px 15px;
   font-size: 11px;
-  letter-spacing: .5px;
 }
 
 footer strong {
-  color: #e9a9bd;
+  color: #edb4c6;
 }
 
 /* MOBILE */
 
 @media (max-width: 700px) {
   header {
-    padding: 16px 6%;
+    padding: 0 6%;
+    height: 68px;
   }
 
   .logo {
-    font-size: 23px;
+    font-size: 22px;
   }
 
   .menu-button {
     display: block;
-    color: var(--black);
   }
 
   nav {
     display: none;
     position: absolute;
-    top: 65px;
+    top: 68px;
     left: 0;
     width: 100%;
+    padding: 23px 7%;
     background: white;
-    padding: 22px 7%;
     flex-direction: column;
     align-items: flex-start;
     gap: 20px;
@@ -495,12 +482,12 @@ footer strong {
   .hero {
     min-height: 620px;
     height: 85vh;
-    background-position: center;
     padding: 100px 7% 60px;
+    background-position: center;
   }
 
   .hero h1 {
-    font-size: 53px;
+    font-size: 52px;
   }
 
   section {
@@ -511,21 +498,42 @@ footer strong {
     gap: 12px;
   }
 
-  .service-card {
-    padding: 18px 13px;
+  .service-item {
+    min-height: 125px;
+    padding: 17px 12px;
+    gap: 10px;
   }
 
-  .service-card h3 {
+  .service-item h3 {
+    font-size: 19px;
+  }
+
+  .service-item p {
+    font-size: 10px;
+  }
+
+  .service-number {
     font-size: 21px;
   }
 
-  .price-list li {
-    font-size: 12px;
-    gap: 5px;
+  .price-category {
+    padding: 23px 20px;
+  }
+
+  .price-category h3 {
+    font-size: 25px;
+  }
+
+  .price-row {
+    font-size: 13px;
   }
 
   .gallery-grid {
     gap: 10px;
+  }
+
+  .booking-wrapper {
+    padding: 22px 17px;
   }
 
   .booking-form {
@@ -537,16 +545,6 @@ footer strong {
     grid-column: auto;
   }
 }
-
-@media (max-width: 360px) {
-  .service-card {
-    padding: 14px 10px;
-  }
-
-  .price-list li {
-    font-size: 11px;
-  }
-}
 </style>
 </head>
 
@@ -554,213 +552,229 @@ footer strong {
 
 <header>
   <a href="#home" class="logo">MA<span>.</span>ARTISTRY</a>
-
-  <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+  <button class="menu-button" id="menuButton" aria-label="Toggle navigation">☰</button>
 
   <nav id="navigation">
     <a href="#home">Home</a>
-    <a href="#about">About</a>
     <a href="#services">Services</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#booking">Book Now</a>
-    <a href="#contact" class="nav-book">Contact</a>
+    <a href="#pricing">Price List</a>
+    <a href="#gallery">Our Work</a>
+    <a href="#booking">Appointments</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main>
 
-  <!-- HOMEPAGE -->
-  <section class="hero" id="home">
-    <div class="hero-content">
-      <p class="hero-tag">NAILS • LASHES • BEAUTY</p>
-      <h1>Where Beauty Meets <span>Perfection.</span></h1>
-      <p class="hero-description">
-        Welcome to MA.Artistry. Your destination for beautiful nails,
-        cluster lashes and beauty services.
-      </p>
-      <a href="#booking" class="primary-button">Book an Appointment</a>
-    </div>
-  </section>
+<!-- HOMEPAGE -->
 
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="about-content">
-      <div class="section-heading">
-        <small>GET TO KNOW US</small>
-        <h2>About MA.Artistry</h2>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="hero-label">NAILS • LASHES • BEAUTY</p>
+    <h1>Where Beauty Meets <span>Perfection.</span></h1>
+    <p class="hero-description">
+      Welcome to MA.Artistry.
+    </p>
+    <a href="#booking" class="primary-button">Book an Appointment</a>
+  </div>
+</section>
+
+<!-- OUR SERVICES -->
+
+<section class="services" id="services">
+  <div class="section-heading">
+    <small>WHAT WE DO</small>
+    <h2>Our Services</h2>
+  </div>
+
+  <div class="service-grid">
+
+    <div class="service-item">
+      <span class="service-number">01</span>
+      <div>
+        <h3>Nail Artistry</h3>
+        <p>Beautiful nails, detailed finishes.</p>
+      </div>
+    </div>
+
+    <div class="service-item">
+      <span class="service-number">02</span>
+      <div>
+        <h3>Cluster Lashes</h3>
+        <p>Beautiful lash styles and sets.</p>
+      </div>
+    </div>
+
+    <div class="service-item">
+      <span class="service-number">03</span>
+      <div>
+        <h3>Pedicure</h3>
+        <p>Foot care and pampering.</p>
+      </div>
+    </div>
+
+    <div class="service-item">
+      <span class="service-number">04</span>
+      <div>
+        <h3>Piercing</h3>
+        <p>Available piercing services.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICE LIST: EACH CATEGORY HAS ITS OWN SECTION -->
+
+<section class="pricing" id="pricing">
+  <div class="section-heading">
+    <small>OUR RATES</small>
+    <h2>Price List</h2>
+    <p>Explore our service prices below.</p>
+  </div>
+
+  <div class="price-container">
+
+    <div class="price-category">
+      <h3>Nail Artistry</h3>
+      <div class="price-row"><span>Gel Sets</span><strong>₦10,000+</strong></div>
+      <div class="price-row"><span>Acrylic Sets</span><strong>₦12,000+</strong></div>
+      <div class="price-row"><span>Toenails</span><strong>₦5,000+</strong></div>
+      <div class="price-row"><span>Soak Off</span><strong>₦5,000</strong></div>
+      <div class="price-row"><span>Refill</span><strong>Price varies</strong></div>
+    </div>
+
+    <div class="price-category">
+      <h3>Cluster Lashes</h3>
+      <div class="price-row"><span>Classic</span><strong>₦5,000</strong></div>
+      <div class="price-row"><span>Hybrid</span><strong>₦7,000</strong></div>
+      <div class="price-row"><span>Volume</span><strong>₦11,000</strong></div>
+      <div class="price-row"><span>Wispy</span><strong>₦3,000</strong></div>
+      <div class="price-row"><span>Cat Eye</span><strong>₦2,000</strong></div>
+      <div class="price-row"><span>Bottom Lash</span><strong>₦5,000</strong></div>
+      <div class="price-row"><span>Refill</span><strong>Price varies</strong></div>
+    </div>
+
+    <div class="price-category">
+      <h3>Pedicure</h3>
+      <div class="price-row"><span>Classic Pedicure</span><strong>₦13,000</strong></div>
+      <div class="price-row"><span>Jelly Pedicure</span><strong>₦16,000</strong></div>
+    </div>
+
+    <div class="price-category">
+      <h3>Piercing</h3>
+      <div class="price-row"><span>Available Piercings</span><strong>From ₦5,000</strong></div>
+      <p class="price-note">Contact us for enquiries about available piercing options.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- A LITTLE LOOK AT OUR WORK -->
+
+<section class="gallery" id="gallery">
+  <div class="section-heading">
+    <small>OUR WORK</small>
+    <h2>A Little Look at Our Work</h2>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="IMG_6164.jpeg" alt="MA.Artistry work" loading="lazy">
+    <img src="IMG_5858.jpeg" alt="MA.Artistry work" loading="lazy">
+    <img src="IMG_6204.jpeg" alt="MA.Artistry work" loading="lazy">
+    <img src="3c03b0e7-c37c-4c9c-9e42-0758511215ec.jpeg" alt="MA.Artistry work" loading="lazy">
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+
+<section class="booking" id="booking">
+  <div class="section-heading">
+    <small>RESERVE YOUR SPOT</small>
+    <h2>Book an Appointment</h2>
+    <p>Fill in your details to send your appointment request directly to our WhatsApp.</p>
+  </div>
+
+  <div class="booking-wrapper">
+    <form class="booking-form" id="bookingForm">
+
+      <div class="form-group">
+        <label for="customerName">Full Name</label>
+        <input type="text" id="customerName" placeholder="Your full name" required>
       </div>
 
-      <p>
-        MA.Artistry is a beauty studio built around creativity, detail
-        and the love of making every appointment a special experience.
-        From nail artistry and cluster lashes to pedicures and piercings,
-        we bring care and attention to every service we offer.
-        Our goal is simple: to give you beautiful results and an
-        experience worth coming back for.
-      </p>
-    </div>
-  </section>
+      <div class="form-group">
+        <label for="customerPhone">Phone Number</label>
+        <input type="tel" id="customerPhone" placeholder="Your phone number" required>
+      </div>
 
-  <!-- SERVICES AND PRICES -->
-  <section class="services" id="services">
-    <div class="section-heading">
-      <small>WHAT WE OFFER</small>
-      <h2>Our Services</h2>
-      <p>Explore our beauty services and current starting prices.</p>
-    </div>
+      <div class="form-group full">
+        <label for="selectedService">Service</label>
+        <select id="selectedService" required>
+          <option value="">Select a service</option>
+          <option>Nail Artistry</option>
+          <option>Cluster Lashes - Classic</option>
+          <option>Cluster Lashes - Hybrid</option>
+          <option>Cluster Lashes - Volume</option>
+          <option>Cluster Lashes - Wispy</option>
+          <option>Cluster Lashes - Cat Eye</option>
+          <option>Cluster Lashes - Bottom Lash</option>
+          <option>Cluster Lashes - Refill</option>
+          <option>Pedicure - Classic</option>
+          <option>Pedicure - Jelly</option>
+          <option>Piercing</option>
+        </select>
+      </div>
 
-    <div class="service-grid">
+      <div class="form-group">
+        <label for="appointmentDate">Preferred Date</label>
+        <input type="date" id="appointmentDate" required>
+      </div>
 
-      <article class="service-card">
-        <span class="service-number">01</span>
-        <h3>Nail Artistry</h3>
-        <ul class="price-list">
-          <li><span>Gel Sets</span><span>₦10,000+</span></li>
-          <li><span>Acrylic Sets</span><span>₦12,000+</span></li>
-          <li><span>Toenails</span><span>₦5,000+</span></li>
-          <li><span>Soak Off</span><span>₦5,000</span></li>
-          <li><span>Refill</span><span>Price varies</span></li>
-        </ul>
-      </article>
+      <div class="form-group">
+        <label for="appointmentTime">Preferred Time</label>
+        <input type="time" id="appointmentTime" required>
+      </div>
 
-      <article class="service-card">
-        <span class="service-number">02</span>
-        <h3>Cluster Lashes</h3>
-        <ul class="price-list">
-          <li><span>Classic</span><span>₦5,000</span></li>
-          <li><span>Hybrid</span><span>₦7,000</span></li>
-          <li><span>Volume</span><span>₦11,000</span></li>
-          <li><span>Wispy</span><span>₦3,000</span></li>
-          <li><span>Cat Eye</span><span>₦2,000</span></li>
-          <li><span>Bottom Lash</span><span>₦5,000</span></li>
-          <li><span>Refill</span><span>Price varies</span></li>
-        </ul>
-      </article>
+      <button type="submit" class="submit-button">
+        BOOK VIA WHATSAPP
+      </button>
 
-      <article class="service-card">
-        <span class="service-number">03</span>
-        <h3>Pedicure</h3>
-        <ul class="price-list">
-          <li><span>Classic Pedicure</span><span>₦13,000</span></li>
-          <li><span>Jelly Pedicure</span><span>₦16,000</span></li>
-        </ul>
-      </article>
+    </form>
 
-      <article class="service-card">
-        <span class="service-number">04</span>
-        <h3>Piercing</h3>
-        <ul class="price-list">
-          <li><span>Available Piercings</span><span>₦5,000+</span></li>
-        </ul>
-        <p class="service-note">Send us a message to make enquiries about available piercing options.</p>
-      </article>
+    <p class="booking-note">
+      Your details will be sent to MA.Artistry on WhatsApp.
+    </p>
+  </div>
+</section>
 
-    </div>
-  </section>
+<!-- CONTACT -->
 
-  <!-- GALLERY -->
-  <section class="gallery" id="gallery">
-    <div class="section-heading">
-      <small>A LOOK AT OUR WORK</small>
-      <h2>Our Gallery</h2>
-      <p>A selection of work from MA.Artistry.</p>
-    </div>
+<section class="contact" id="contact">
+  <div class="section-heading">
+    <small>CONTACT US</small>
+    <h2>Let's Connect</h2>
+    <p>For bookings and enquiries, reach us through any of our platforms.</p>
+  </div>
 
-    <div class="gallery-grid">
-      <img src="IMG_6164.jpeg" alt="MA.Artistry beauty work one" loading="lazy">
-      <img src="IMG_5858.jpeg" alt="MA.Artistry beauty work two" loading="lazy">
-      <img src="IMG_6204.jpeg" alt="MA.Artistry beauty work three" loading="lazy">
-      <img src="3c03b0e7-c37c-4c9c-9e42-0758511215ec.jpeg" alt="MA.Artistry beauty work four" loading="lazy">
-    </div>
-  </section>
+  <div class="contact-details">
+    <p><strong>Location</strong></p>
+    <p>Atapa Junction, Ige, Ipaja, Lagos</p>
+    <p><strong>Phone / WhatsApp</strong></p>
+    <p>0704 225 6895</p>
+  </div>
 
-  <!-- BOOKING FORM -->
-  <section class="booking" id="booking">
-    <div class="section-heading">
-      <small>LET'S GET YOU BOOKED</small>
-      <h2>Book an Appointment</h2>
-      <p>Fill in your details and send your booking request directly to us on WhatsApp.</p>
-    </div>
-
-    <div class="booking-wrapper">
-      <form class="booking-form" id="bookingForm">
-
-        <div class="form-group">
-          <label for="customerName">Full Name</label>
-          <input type="text" id="customerName" placeholder="Enter your full name" required>
-        </div>
-
-        <div class="form-group">
-          <label for="customerPhone">Phone Number</label>
-          <input type="tel" id="customerPhone" placeholder="Enter your phone number" required>
-        </div>
-
-        <div class="form-group full">
-          <label for="selectedService">Select Service</label>
-          <select id="selectedService" required>
-            <option value="">Choose a service</option>
-            <option>Nail Artistry</option>
-            <option>Cluster Lashes - Classic</option>
-            <option>Cluster Lashes - Hybrid</option>
-            <option>Cluster Lashes - Volume</option>
-            <option>Cluster Lashes - Wispy</option>
-            <option>Cluster Lashes - Cat Eye</option>
-            <option>Cluster Lashes - Bottom Lash</option>
-            <option>Cluster Lashes - Refill</option>
-            <option>Pedicure - Classic</option>
-            <option>Pedicure - Jelly</option>
-            <option>Piercing</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="appointmentDate">Preferred Date</label>
-          <input type="date" id="appointmentDate" required>
-        </div>
-
-        <div class="form-group">
-          <label for="appointmentTime">Preferred Time</label>
-          <input type="time" id="appointmentTime" required>
-        </div>
-
-        <button type="submit" class="submit-button">
-          Send Booking Request on WhatsApp
-        </button>
-
-      </form>
-
-      <p class="booking-note">
-        Your booking request will open in WhatsApp for you to send.
-      </p>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="section-heading">
-      <small>WE'D LOVE TO HEAR FROM YOU</small>
-      <h2>Get in Touch</h2>
-      <p>For appointments and enquiries, reach MA.Artistry through our contact channels.</p>
-    </div>
-
-    <div class="contact-details">
-      <p><strong>Location</strong></p>
-      <p>Atapa Junction, Ige, Ipaja, Lagos</p>
-      <p><strong>Phone / WhatsApp</strong></p>
-      <p>0704 225 6895</p>
-    </div>
-
-    <div class="contact-links">
-      <a href="https://wa.me/2347042256895" target="_blank" rel="noopener">WHATSAPP</a>
-      <a href="https://www.instagram.com/ma.artistry.studio/" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="https://www.tiktok.com/@ma.artistry.studio" target="_blank" rel="noopener">TIKTOK</a>
-    </div>
-  </section>
+  <div class="contact-links">
+    <a href="https://wa.me/2347042256895" target="_blank" rel="noopener">WHATSAPP</a>
+    <a href="https://www.instagram.com/ma.artistry.studio/" target="_blank" rel="noopener">INSTAGRAM</a>
+    <a href="https://www.tiktok.com/@ma.artistry.studio" target="_blank" rel="noopener">TIKTOK</a>
+  </div>
+</section>
 
 </main>
 
 <footer>
-  <p><strong>MA.ARTISTRY</strong> — Where Beauty Meets Perfection</p>
+  <p><strong>MA.ARTISTRY</strong> | Where Beauty Meets Perfection</p>
   <p>© 2026 MA.Artistry. All rights reserved.</p>
 </footer>
 
@@ -772,21 +786,21 @@ menuButton.addEventListener("click", function () {
   navigation.classList.toggle("active");
 });
 
-document.querySelectorAll("#navigation a").forEach(function (link) {
-  link.addEventListener("click", function () {
+document.querySelectorAll("#navigation a").forEach(function(link) {
+  link.addEventListener("click", function() {
     navigation.classList.remove("active");
   });
 });
 
 const dateInput = document.getElementById("appointmentDate");
 const today = new Date();
-const localToday = new Date(
+const localDate = new Date(
   today.getTime() - today.getTimezoneOffset() * 60000
 ).toISOString().split("T")[0];
 
-dateInput.min = localToday;
+dateInput.min = localDate;
 
-document.getElementById("bookingForm").addEventListener("submit", function (event) {
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
   event.preventDefault();
 
   const name = document.getElementById("customerName").value.trim();
@@ -796,17 +810,17 @@ document.getElementById("bookingForm").addEventListener("submit", function (even
   const time = document.getElementById("appointmentTime").value;
 
   const message =
-    "Hello MA.Artistry! I would like to book an appointment.\n\n" +
-    "Full Name: " + name + "\n" +
+    "Hello MA.Artistry, I would like to book an appointment.\n\n" +
+    "Name: " + name + "\n" +
     "Phone Number: " + phone + "\n" +
     "Service: " + service + "\n" +
     "Preferred Date: " + date + "\n" +
     "Preferred Time: " + time;
 
-  const whatsappURL =
+  const whatsappLink =
     "https://wa.me/2347042256895?text=" + encodeURIComponent(message);
 
-  window.open(whatsappURL, "_blank");
+  window.open(whatsappLink, "_blank");
 });
 </script>
 
