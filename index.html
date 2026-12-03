@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -259,7 +260,8 @@ section {
 }
 
 .booking-container input,
-.booking-container select {
+.booking-container select,
+.booking-container textarea {
   width: 100%;
   padding: 14px;
   margin-bottom: 19px;
@@ -269,20 +271,66 @@ section {
   border-radius: 3px;
   outline: none;
   font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .booking-container input:focus,
-.booking-container select:focus {
+.booking-container textarea:focus {
   border-color: var(--pink);
 }
 
-.booking-container input::placeholder {
+.booking-container input::placeholder,
+.booking-container textarea::placeholder {
   color: #888;
 }
 
-.booking-container select option {
-  background: #111;
-  color: white;
+.service-selection {
+  margin-bottom: 22px;
+}
+
+.service-selection h3 {
+  color: var(--pink);
+  font-size: 15px;
+  margin: 17px 0 10px;
+}
+
+.service-option {
+  display: flex !important;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 13px;
+  margin-bottom: 7px;
+  background: #090909;
+  border: 1px solid #40363c;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 13px !important;
+}
+
+.service-option:hover {
+  border-color: var(--pink);
+}
+
+.service-option input {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--pink);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.booking-note {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  margin: -9px 0 20px;
+}
+
+.booking-container textarea {
+  min-height: 105px;
+  resize: vertical;
 }
 
 .booking-container button {
@@ -300,6 +348,13 @@ section {
 
 .booking-container button:hover {
   background: #f0b3ca;
+}
+
+.confirmation-note {
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+  margin-top: 15px;
 }
 
 .contact {
@@ -526,13 +581,18 @@ footer p {
       <h3>Pedicure</h3>
 
       <div class="price-row">
-        <span>Classic Pedicure</span>
-        <span>₦13,000</span>
+        <span>Female Pedicure</span>
+        <span>₦8,500</span>
       </div>
 
       <div class="price-row">
-        <span>Jelly Pedicure</span>
-        <span>₦16,000</span>
+        <span>Male Pedicure</span>
+        <span>₦11,000</span>
+      </div>
+
+      <div class="price-row">
+        <span>Jelly Pedicure Add-on</span>
+        <span>+₦3,000</span>
       </div>
     </div>
 
@@ -569,22 +629,113 @@ footer p {
   </div>
 
   <div class="booking-container">
+
     <form id="bookingForm">
 
       <label for="fullname">Full Name</label>
-      <input type="text" id="fullname" placeholder="Enter your full name" required>
+      <input type="text" id="fullname"
+        placeholder="Enter your full name" required>
 
       <label for="phone">Phone Number</label>
-      <input type="tel" id="phone" placeholder="Enter your phone number" required>
+      <input type="tel" id="phone"
+        placeholder="Enter your phone number" required>
 
-      <label for="service">Choose a Service</label>
-      <select id="service" required>
-        <option value="">Select a service</option>
-        <option>Nail Artistry</option>
-        <option>Cluster Lashes</option>
-        <option>Pedicure</option>
-        <option>Piercing</option>
-      </select>
+      <div class="service-selection">
+
+        <label>Select Your Services</label>
+        <p class="booking-note">
+          You can select more than one service.
+        </p>
+
+        <h3>Nail Artistry</h3>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Gel Sets">
+          Gel Sets
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Acrylic Sets">
+          Acrylic Sets
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Toenails">
+          Toenails
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Soak Off">
+          Soak Off
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Nail Refill">
+          Nail Refill
+        </label>
+
+        <h3>Cluster Lashes</h3>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Classic Lashes">
+          Classic
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Hybrid Lashes">
+          Hybrid
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Volume Lashes">
+          Volume
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Wispy Lashes">
+          Wispy
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Cat Eye Lashes">
+          Cat Eye
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Bottom Lash">
+          Bottom Lash
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Lash Refill">
+          Lash Refill
+        </label>
+
+        <h3>Pedicure</h3>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Female Pedicure">
+          Female Pedicure
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Male Pedicure">
+          Male Pedicure
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Jelly Pedicure Add-on">
+          Jelly Pedicure Add-on (+₦3,000)
+        </label>
+
+        <h3>Piercing</h3>
+
+        <label class="service-option">
+          <input type="checkbox" name="services" value="Piercing">
+          Piercing
+        </label>
+
+      </div>
 
       <label for="date">Preferred Date</label>
       <input type="date" id="date" required>
@@ -592,9 +743,25 @@ footer p {
       <label for="time">Preferred Time</label>
       <input type="time" id="time" required>
 
+      <label for="notes">
+        Additional Notes
+      </label>
+
+      <textarea id="notes"
+        placeholder="Please be specific about your preferred designs or any special requests (e.g. French tips, plain nails with French tips, toenails with French tips, etc.). Additional charges may apply depending on your choice."></textarea>
+
+      <p class="booking-note">
+        Please note: An additional charge may apply for excessive callus buildup, hardened skin or feet requiring extra care and treatment. This will be communicated before the service begins.
+      </p>
+
       <button type="submit">BOOK VIA WHATSAPP</button>
 
+      <p class="confirmation-note">
+        Your appointment is subject to availability and will only be confirmed once you receive confirmation from MA.Artistry.
+      </p>
+
     </form>
+
   </div>
 </section>
 
@@ -630,22 +797,37 @@ document.getElementById("bookingForm").addEventListener("submit", function(event
 
   const name = document.getElementById("fullname").value.trim();
   const phone = document.getElementById("phone").value.trim();
-  const service = document.getElementById("service").value;
   const date = document.getElementById("date").value;
   const time = document.getElementById("time").value;
+  const notes = document.getElementById("notes").value.trim();
+
+  const selectedServices = Array.from(
+    document.querySelectorAll('input[name="services"]:checked')
+  ).map(function(service) {
+    return service.value;
+  });
+
+  if (selectedServices.length === 0) {
+    alert("Please select at least one service.");
+    return;
+  }
 
   const message =
-    "Hello MA.Artistry, I would like to book an appointment.%0A%0A" +
+    "Hello MA.Artistry! I'd like to make a booking.%0A%0A" +
     "Full Name: " + encodeURIComponent(name) + "%0A" +
     "Phone Number: " + encodeURIComponent(phone) + "%0A" +
-    "Service: " + encodeURIComponent(service) + "%0A" +
+    "Selected Services: " + encodeURIComponent(selectedServices.join(", ")) + "%0A" +
     "Preferred Date: " + encodeURIComponent(date) + "%0A" +
-    "Preferred Time: " + encodeURIComponent(time);
+    "Preferred Time: " + encodeURIComponent(time) + "%0A" +
+    "Additional Notes: " + encodeURIComponent(notes || "None") +
+    "%0A%0AI look forward to your confirmation. Thank you!";
 
-  window.open("https://wa.me/2347042256895?text=" + message, "_blank");
+  window.open(
+    "https://wa.me/2347042256895?text=" + message,
+    "_blank"
+  );
 });
 </script>
 
 </body>
 </html>
-
